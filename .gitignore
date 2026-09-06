@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.venv-lstm/
+__pycache__/
+*.pyc
+outputs/member4/lstm/
