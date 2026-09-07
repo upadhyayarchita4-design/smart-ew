@@ -1,0 +1,12 @@
+{
+    "mae": 10571.7998046875,
+    "mse": 11936892928.0,
+    "rmse": 109256.08874566213,
+    "sequence_length": 10,
+    "train_ratio": 0.7,
+    "validation_ratio": 0.15,
+    "test_ratio": 0.15,
+    "training_samples": 34691,
+    "validation_samples": 7237,
+    "test_samples": 7243
+}

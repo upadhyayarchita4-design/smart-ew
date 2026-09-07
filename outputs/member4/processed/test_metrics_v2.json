@@ -1,0 +1,23 @@
+{
+    "model": "LSTM_v2",
+    "target": "log1p(emitter_pri)",
+    "target_inverse": "expm1",
+    "sequence_length": 10,
+    "train_ratio": 0.7,
+    "validation_ratio": 0.15,
+    "test_ratio": 0.15,
+    "epochs": 50,
+    "batch_size": 64,
+    "training_samples": 34691,
+    "validation_samples": 7237,
+    "test_samples": 7243,
+    "number_of_features": 5,
+    "lstm_mae": 9503.300430981904,
+    "lstm_mse": 12292209530.196753,
+    "lstm_rmse": 110870.23735068286,
+    "naive_mae": 16064.95737191608,
+    "naive_mse": 21816947249.301464,
+    "naive_rmse": 147705.61008066506,
+    "mae_improvement_percent": 40.84453378261011,
+    "rmse_improvement_percent": 24.938370797064277
+}
