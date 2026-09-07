@@ -1,0 +1,15 @@
+check,status,details
+Threat columns,PASS,All required threat columns are present.
+Threat emitter IDs,PASS,31 unique emitters found.
+Threat score range,PASS,All threat scores are within 0 to 1.
+Threat levels,PASS,"Detected levels: ['HIGH', 'LOW', 'MEDIUM']"
+Environment emitter IDs,PASS,31 environment records found.
+Environment information,PASS,"Available fields: ['activity_state', 'temporal_state', 'emitter_state']"
+Strategy columns,PASS,All required strategy columns are present.
+Scan order,PASS,Scan order is continuous and unique.
+Strategy threat scores,PASS,All strategy threat scores are valid.
+Priority ordering,PASS,Strategy is ordered by decreasing threat score.
+Scan actions,PASS,"Actions detected: ['IMMEDIATE_SCAN', 'NORMAL_SCAN', 'PRIORITY_SCAN']"
+Threat/environment consistency,PASS,Emitter IDs match between threat and environment outputs.
+Threat/strategy consistency,PASS,Emitter IDs match between threat and strategy outputs.
+Environment/strategy consistency,PASS,Emitter IDs match between environment and strategy outputs.
