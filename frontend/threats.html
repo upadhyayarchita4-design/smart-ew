@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Threat Assessment | Smart EW Scan Strategy</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+
+</head>
+
+<body>
+
+
+<header class="top-header">
+
+    <div class="brand-section">
+
+        <div class="emblem">
+            <span>
+                <img
+                    src="assets/national-emblem.jpeg"
+                    alt="National Emblem of India"
+                    class="national-emblem">
+            </span>
+        </div>
+
+        <div>
+            <h1>Defence Research &amp; Development</h1>
+            <p>Smart Electronic Warfare System</p>
+        </div>
+
+    </div>
+
+
+    <div class="system-title">
+
+        <div class="system-icon">◉</div>
+
+        <div>
+            <h2>SMART EW SCAN STRATEGY</h2>
+            <p>AI-Based Cognitive Electronic Warfare Dashboard</p>
+        </div>
+
+    </div>
+
+
+    <div class="system-status-wrapper">
+
+        <span class="status-dot"></span>
+
+        <span id="system-status">
+            SYSTEM CONNECTING
+        </span>
+
+    </div>
+
+</header>
+
+
+<nav class="navigation">
+
+    <div class="nav-links">
+
+        <a
+            href="index.html"
+            class="nav-link"
+            data-page="home">
+            HOME
+        </a>
+
+        <a
+            href="analytics.html"
+            class="nav-link"
+            data-page="analytics">
+            RF SPECTRUM
+        </a>
+
+        <a
+            href="emitters.html"
+            class="nav-link"
+            data-page="emitters">
+            EMITTER TRACKING
+        </a>
+
+        <a
+            href="analytics.html"
+            class="nav-link"
+            data-page="analytics">
+            AI PREDICTION
+        </a>
+
+        <a
+            href="scan.html"
+            class="nav-link"
+            data-page="scan">
+            SMART SCAN
+        </a>
+
+        <a
+            href="performance.html"
+            class="nav-link"
+            data-page="performance">
+            PERFORMANCE
+        </a>
+
+    </div>
+
+
+    <div class="configuration">
+
+        <span>CONFIGURATION</span>
+
+        <select id="configuration-select">
+            <option value="auto">AUTO</option>
+        </select>
+
+    </div>
+
+</nav>
+
+
+<main class="dashboard" id="page-content">
+
+
+    <section class="page-heading">
+
+        <div>
+
+            <span class="section-label">
+                THREAT INTELLIGENCE
+            </span>
+
+            <h2>
+                Threat Assessment
+            </h2>
+
+            <p>
+                Dynamic threat evaluation of detected RF emitters
+                using AI-assisted electronic warfare intelligence.
+            </p>
+
+        </div>
+
+
+        <div class="system-clock">
+
+            <div id="system-time">
+                --:--:--
+            </div>
+
+            <span>
+                SYSTEM TIME
+            </span>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="summary-grid">
+
+
+        <div class="summary-card">
+
+            <span class="card-label">
+                TOTAL EMITTERS
+            </span>
+
+            <div
+                id="total-threat-emitters"
+                class="card-value">
+                —
+            </div>
+
+            <span
+                id="total-threat-description"
+                class="card-description">
+                Awaiting threat data
+            </span>
+
+        </div>
+
+
+
+        <div class="summary-card">
+
+            <span class="card-label">
+                HIGH THREAT
+            </span>
+
+            <div
+                id="high-threat-count"
+                class="card-value">
+                —
+            </div>
+
+            <span
+                id="high-threat-description"
+                class="card-description">
+                Priority threats
+            </span>
+
+        </div>
+
+
+
+        <div class="summary-card">
+
+            <span class="card-label">
+                MEDIUM THREAT
+            </span>
+
+            <div
+                id="medium-threat-count"
+                class="card-value">
+                —
+            </div>
+
+            <span
+                id="medium-threat-description"
+                class="card-description">
+                Moderate threats
+            </span>
+
+        </div>
+
+
+
+        <div class="summary-card">
+
+            <span class="card-label">
+                LOW THREAT
+            </span>
+
+            <div
+                id="low-threat-count"
+                class="card-value">
+                —
+            </div>
+
+            <span
+                id="low-threat-description"
+                class="card-description">
+                Lower priority signals
+            </span>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="panel threat-panel">
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="section-label">
+                    THREAT DISTRIBUTION
+                </span>
+
+                <h3>
+                    Current Threat Environment
+                </h3>
+
+            </div>
+
+            <div
+                id="threat-data-status">
+                LOADING
+            </div>
+
+        </div>
+
+
+        <div class="threat-summary">
+
+
+            <div class="threat-box high">
+
+                <span
+                    class="threat-count"
+                    id="distribution-high">
+                    —
+                </span>
+
+                <span>
+                    HIGH
+                </span>
+
+            </div>
+
+
+            <div class="threat-box medium">
+
+                <span
+                    class="threat-count"
+                    id="distribution-medium">
+                    —
+                </span>
+
+                <span>
+                    MEDIUM
+                </span>
+
+            </div>
+
+
+            <div class="threat-box low">
+
+                <span
+                    class="threat-count"
+                    id="distribution-low">
+                    —
+                </span>
+
+                <span>
+                    LOW
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="section-label">
+                    EMITTER THREAT DATABASE
+                </span>
+
+                <h3>
+                    Dynamic Threat Intelligence
+                </h3>
+
+            </div>
+
+            <div>
+                <span id="threat-table-count">
+                    — emitters
+                </span>
+            </div>
+
+        </div>
+
+
+
+        <div class="table-container">
+
+            <table class="data-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            EMITTER
+                        </th>
+
+                        <th>
+                            THREAT
+                        </th>
+
+                        <th>
+                            THREAT SCORE
+                        </th>
+
+                        <th>
+                            ACTIVITY
+                        </th>
+
+                        <th>
+                            CURRENT PRI
+                        </th>
+
+                        <th>
+                            PREDICTED PRI
+                        </th>
+
+                        <th>
+                            PRIORITY
+                        </th>
+
+                        <th>
+                            SCAN ORDER
+                        </th>
+
+                        <th>
+                            SCAN ACTION
+                        </th>
+
+                        <th>
+                            AI STATUS
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="threat-table-body">
+
+                    <tr>
+
+                        <td colspan="10">
+
+                            Loading threat intelligence...
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="section-label">
+                    THREAT SYSTEM STATUS
+                </span>
+
+                <h3>
+                    Assessment Status
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <div class="decision-content">
+
+            <div class="strategy-message">
+
+                <span class="small-label">
+                    DATA SOURCE
+                </span>
+
+                <p id="threat-source">
+                    Waiting for backend threat data...
+                </p>
+
+            </div>
+
+
+            <div class="strategy-message">
+
+                <span class="small-label">
+                    LAST UPDATE
+                </span>
+
+                <p id="threat-last-update">
+                    —
+                </p>
+
+            </div>
+
+
+            <div class="strategy-message">
+
+                <span class="small-label">
+                    SYSTEM MESSAGE
+                </span>
+
+                <p id="threat-system-message">
+                    Threat assessment is waiting for data.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+
+<footer>
+
+    <span>
+        SMART EW SCAN STRATEGY
+    </span>
+
+    <span>
+        AI-ASSISTED ELECTRONIC WARFARE SYSTEM
+    </span>
+
+    <span>
+        API:
+        <b id="api-status">
+            CONNECTING
+        </b>
+    </span>
+
+</footer>
+
+
+
+<script src="js/api.js" defer></script>
+
+<script src="js/threats.js" defer></script>
+
+
+</body>
+
+</html>

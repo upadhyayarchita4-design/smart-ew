@@ -1,0 +1,1891 @@
+/* =====================================================
+   SMART EW SCAN STRATEGY
+   DARK DEFENCE DASHBOARD
+===================================================== */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+
+    --background: #070b10;
+    --panel: #0d131b;
+    --panel-light: #111821;
+    --border: #26313d;
+
+    --text: #e8edf3;
+    --muted: #7890a6;
+
+    --green: #00f5b4;
+    --green-dark: #00a982;
+
+    --blue: #4d8dff;
+
+    --purple: #8b5cf6;
+
+    --red: #ff4d5a;
+    --yellow: #f5c542;
+
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body {
+
+    background: var(--background);
+
+    color: var(--text);
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    min-height: 100vh;
+
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.top-header {
+
+    height: 88px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 38px;
+
+    border-bottom: 1px solid var(--border);
+
+    background: #080c11;
+
+}
+
+.national-emblem {
+    width: 56px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* LEFT BRAND */
+
+.brand-section {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    min-width: 360px;
+
+}
+
+
+.emblem {
+
+    width: 48px;
+
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #d9dfe6;
+
+    font-size: 42px;
+
+    opacity: 0.9;
+
+}
+
+
+.brand-section h1 {
+
+    font-size: 18px;
+
+    letter-spacing: 0.2px;
+
+    font-weight: 700;
+
+}
+
+
+.brand-section p {
+
+    margin-top: 4px;
+
+    font-size: 12px;
+
+    color: var(--muted);
+
+}
+
+
+/* CENTER */
+
+.system-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+}
+
+
+.system-icon {
+
+    width: 43px;
+
+    height: 43px;
+
+    border: 1px solid var(--green);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--green);
+
+    font-size: 20px;
+
+}
+
+
+.system-title h2 {
+
+    font-size: 20px;
+
+    letter-spacing: 1.4px;
+
+}
+
+
+.system-title p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    margin-top: 4px;
+
+}
+
+
+/* STATUS */
+
+.system-status-wrapper {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    min-width: 170px;
+
+    justify-content: flex-end;
+
+    font-size: 11px;
+
+    color: var(--green);
+
+    letter-spacing: 0.6px;
+
+}
+
+
+.status-dot,
+.live-dot {
+
+    width: 8px;
+
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: var(--green);
+
+    box-shadow: 0 0 12px var(--green);
+
+}
+
+
+.system-status-wrapper.offline {
+
+    color: var(--red);
+
+}
+
+
+.system-status-wrapper.offline .status-dot {
+
+    background: var(--red);
+
+    box-shadow: 0 0 10px var(--red);
+
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+.navigation {
+
+    height: 62px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 30px;
+
+    border-bottom: 1px solid var(--border);
+
+    background: #090e14;
+
+}
+
+
+.nav-links {
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+}
+
+
+.nav-link {
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 20px;
+
+    color: #8195a9;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    letter-spacing: 0.7px;
+
+    position: relative;
+
+    transition: 0.2s;
+
+}
+
+
+.nav-link:hover {
+
+    color: var(--text);
+
+}
+
+
+.nav-link.active {
+
+    color: var(--green);
+
+}
+
+
+.nav-link.active::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 8px;
+
+    right: 8px;
+
+    height: 2px;
+
+    background: var(--green);
+
+}
+
+
+/* CONFIGURATION */
+
+.configuration {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+.configuration span {
+
+    color: var(--muted);
+
+    font-size: 9px;
+
+    letter-spacing: 0.7px;
+
+}
+
+
+.configuration select {
+
+    background: var(--panel);
+
+    border: 1px solid var(--border);
+
+    color: var(--text);
+
+    padding: 8px 12px;
+
+    min-width: 105px;
+
+    border-radius: 3px;
+
+    outline: none;
+
+}
+
+
+/* =====================================================
+   DASHBOARD
+===================================================== */
+
+.dashboard {
+
+    padding: 38px;
+
+}
+
+
+/* =====================================================
+   PAGE HEADING
+===================================================== */
+
+.page-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    margin-bottom: 25px;
+
+}
+
+
+.section-label {
+
+    display: block;
+
+    color: var(--green);
+
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+
+}
+
+
+.page-heading h2 {
+
+    font-size: 27px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.page-heading p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+}
+
+
+.system-clock {
+
+    text-align: right;
+
+}
+
+
+.system-clock div {
+
+    font-family: monospace;
+
+    font-size: 23px;
+
+    letter-spacing: 4px;
+
+    font-weight: bold;
+
+}
+
+
+.system-clock span {
+
+    display: block;
+
+    margin-top: 8px;
+
+    font-size: 9px;
+
+    color: var(--muted);
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =====================================================
+   SUMMARY CARDS
+===================================================== */
+
+.summary-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 14px;
+
+    margin-bottom: 17px;
+
+}
+
+
+.summary-card {
+
+    min-height: 128px;
+
+    background: var(--panel);
+
+    border: 1px solid var(--border);
+
+    padding: 20px;
+
+}
+
+
+.card-label {
+
+    font-size: 9px;
+
+    letter-spacing: 1.2px;
+
+    color: #7d94a9;
+
+}
+
+
+.card-value {
+
+    margin-top: 25px;
+
+    font-size: 27px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+.card-description {
+
+    display: block;
+
+    margin-top: 9px;
+
+    color: var(--muted);
+
+    font-size: 11px;
+
+}
+
+
+/* =====================================================
+   MAIN GRID
+===================================================== */
+
+.main-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 2fr)
+        minmax(390px, 1fr);
+
+    gap: 17px;
+
+}
+
+
+/* =====================================================
+   PANELS
+===================================================== */
+
+.panel {
+
+    background: var(--panel);
+
+    border: 1px solid var(--border);
+
+}
+
+
+.panel-header {
+
+    min-height: 82px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 18px;
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+
+.panel-header h3 {
+
+    font-size: 16px;
+
+}
+
+
+.live-indicator {
+
+    color: var(--green);
+
+    font-size: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+}
+
+
+.ai-badge {
+
+    border: 1px solid var(--purple);
+
+    color: #a78bfa;
+
+    padding: 5px 8px;
+
+    font-size: 10px;
+
+}
+
+
+/* =====================================================
+   SPECTRUM
+===================================================== */
+
+.spectrum-area {
+
+    height: 370px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(10, 25, 38, 0.35),
+            rgba(10, 25, 38, 0.35)
+        );
+
+}
+
+
+.spectrum-grid {
+
+    position: absolute;
+
+    inset: 0;
+
+}
+
+
+.grid-line {
+
+    position: absolute;
+
+    background: rgba(100, 130, 155, 0.08);
+
+}
+
+
+.grid-line.vertical {
+
+    top: 0;
+
+    bottom: 0;
+
+    width: 1px;
+
+}
+
+
+.grid-line.horizontal {
+
+    left: 0;
+
+    right: 0;
+
+    height: 1px;
+
+}
+
+
+.v1 { left: 15%; }
+.v2 { left: 30%; }
+.v3 { left: 45%; }
+.v4 { left: 60%; }
+.v5 { left: 75%; }
+
+.h1 { top: 20%; }
+.h2 { top: 40%; }
+.h3 { top: 60%; }
+.h4 { top: 80%; }
+
+
+.activity-bars {
+
+    position: absolute;
+
+    inset: 25px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    gap: 5px;
+
+}
+
+
+.activity-bar {
+
+    flex: 1;
+
+    min-width: 3px;
+
+    max-width: 18px;
+
+    background: var(--green);
+
+    opacity: 0.65;
+
+    box-shadow: 0 0 8px rgba(0, 245, 180, 0.3);
+
+    transition:
+        height 0.4s ease;
+
+}
+
+
+.activity-bar.high {
+
+    opacity: 0.9;
+
+}
+
+
+.activity-bar.medium {
+
+    opacity: 0.55;
+
+}
+
+
+.activity-bar.low {
+
+    opacity: 0.25;
+
+}
+
+
+.spectrum-empty {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    text-align: center;
+
+    color: #52677b;
+
+    font-size: 11px;
+
+    pointer-events: none;
+
+}
+
+
+.spectrum-empty strong {
+
+    display: block;
+
+    margin-bottom: 9px;
+
+    color: #62778a;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =====================================================
+   DECISION PANEL
+===================================================== */
+
+.decision-content {
+
+    padding: 25px;
+
+}
+
+
+.recommended-emitter {
+
+    text-align: center;
+
+}
+
+
+.small-label {
+
+    font-size: 9px;
+
+    color: var(--muted);
+
+    letter-spacing: 1.2px;
+
+}
+
+
+.emitter-number {
+
+    margin-top: 9px;
+
+    font-size: 34px;
+
+    font-weight: 700;
+
+}
+
+
+.scan-status {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin-top: 8px;
+
+}
+
+
+.threat-badge {
+
+    padding: 5px 12px;
+
+    border: 1px solid var(--border);
+
+    font-size: 10px;
+
+    letter-spacing: 0.7px;
+
+}
+
+
+.threat-badge.high {
+
+    color: var(--red);
+
+    border-color: rgba(255, 77, 90, 0.45);
+
+}
+
+
+.threat-badge.medium {
+
+    color: var(--yellow);
+
+    border-color: rgba(245, 197, 66, 0.45);
+
+}
+
+
+.threat-badge.low {
+
+    color: var(--green);
+
+    border-color: rgba(0, 245, 180, 0.4);
+
+}
+
+
+.scan-action {
+
+    color: var(--muted);
+
+    font-size: 11px;
+
+}
+
+
+/* PRI */
+
+.pri-display {
+
+    margin-top: 28px;
+
+    padding: 20px 10px;
+
+    border-top: 1px solid var(--border);
+
+    border-bottom: 1px solid var(--border);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 20px;
+
+}
+
+
+.pri-column {
+
+    text-align: center;
+
+}
+
+
+.pri-column span {
+
+    display: block;
+
+    color: var(--muted);
+
+    font-size: 8px;
+
+    letter-spacing: 0.8px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.pri-column strong {
+
+    font-family: monospace;
+
+    font-size: 20px;
+
+}
+
+
+.pri-arrow {
+
+    color: var(--green);
+
+    font-size: 20px;
+
+}
+
+
+/* METRICS */
+
+.scan-metrics {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    margin-top: 20px;
+
+}
+
+
+.metric {
+
+    text-align: center;
+
+    border-right: 1px solid var(--border);
+
+    padding: 4px;
+
+}
+
+
+.metric:last-child {
+
+    border-right: none;
+
+}
+
+
+.metric span {
+
+    display: block;
+
+    color: var(--muted);
+
+    font-size: 8px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.metric strong {
+
+    font-size: 13px;
+
+}
+
+
+/* STRATEGY */
+
+.strategy-message {
+
+    margin-top: 20px;
+
+    padding: 13px;
+
+    border: 1px solid var(--border);
+
+    background: #0a1017;
+
+}
+
+
+.strategy-message p {
+
+    margin-top: 7px;
+
+    color: #b4c2ce;
+
+    font-size: 11px;
+
+}
+
+
+/* =====================================================
+   THREAT PANEL
+===================================================== */
+
+.threat-panel {
+
+    margin-top: 17px;
+
+}
+
+
+.threat-panel .panel-header > div:last-child {
+
+    color: var(--muted);
+
+    font-size: 10px;
+
+}
+
+
+.threat-summary {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+}
+
+
+.threat-box {
+
+    min-height: 95px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 14px;
+
+    border-right: 1px solid var(--border);
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.threat-box:last-child {
+
+    border-right: none;
+
+}
+
+
+.threat-count {
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+}
+
+
+.threat-box.high .threat-count {
+
+    color: var(--red);
+
+}
+
+
+.threat-box.medium .threat-count {
+
+    color: var(--yellow);
+
+}
+
+
+.threat-box.low .threat-count {
+
+    color: var(--green);
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+
+    height: 48px;
+
+    border-top: 1px solid var(--border);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 38px;
+
+    color: #53687a;
+
+    font-size: 8px;
+
+    letter-spacing: 0.7px;
+
+}
+
+
+#api-status {
+
+    color: var(--green);
+
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .top-header {
+
+        padding: 0 20px;
+
+    }
+
+    .brand-section {
+
+        min-width: auto;
+
+    }
+
+    .system-title {
+
+        display: none;
+
+    }
+
+    .navigation {
+
+        overflow-x: auto;
+
+    }
+
+    .main-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .summary-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+    .dashboard {
+
+        padding: 20px;
+
+    }
+
+    .nav-link {
+
+        padding: 0 12px;
+
+    }
+
+    .page-heading {
+
+        align-items: flex-start;
+
+    }
+
+    .system-clock {
+
+        display: none;
+
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .summary-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .threat-summary {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .threat-box {
+
+        border-right: none;
+
+        border-bottom: 1px solid var(--border);
+
+    }
+
+    footer {
+
+        display: none;
+
+    }
+
+}
+/* =========================================
+   PERFORMANCE TABLE FIX
+   ========================================= */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    min-width: 650px;
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.data-table thead {
+    display: table-header-group;
+}
+
+.data-table tbody {
+    display: table-row-group;
+}
+
+.data-table tr {
+    display: table-row;
+}
+
+.data-table th {
+    display: table-cell;
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    white-space: nowrap;
+}
+
+.data-table td {
+    display: table-cell;
+    padding: 14px 16px;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    white-space: nowrap;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.data-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+/* Performance status text below tables */
+
+.performance-status {
+    margin-top: 12px;
+    padding: 10px 14px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+/* Make table visible even if another CSS rule
+   accidentally changes table elements */
+
+.dashboard-panel .data-table {
+    display: table !important;
+}
+
+.dashboard-panel .data-table thead {
+    display: table-header-group !important;
+}
+
+.dashboard-panel .data-table tbody {
+    display: table-row-group !important;
+}
+
+.dashboard-panel .data-table tr {
+    display: table-row !important;
+}
+
+.dashboard-panel .data-table th,
+.dashboard-panel .data-table td {
+    display: table-cell !important;
+}
+/* =========================================================
+   SMART-EW PERFORMANCE PAGE
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #07111f;
+    color: #e8f0f8;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.top-header {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    background: #0b1728;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand-title {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.brand-subtitle {
+    margin-top: 4px;
+    font-size: 11px;
+    color: #8fa4b8;
+    letter-spacing: 1.5px;
+}
+
+.system-status {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    padding: 0 32px;
+    height: 48px;
+    background: #091523;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.main-navigation a {
+    color: #8fa4b8;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+}
+
+.main-navigation a:hover {
+    color: #ffffff;
+}
+
+.main-navigation a.active {
+    color: #ffffff;
+}
+
+/* =========================================================
+   MAIN PAGE
+   ========================================================= */
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+/* =========================================================
+   PAGE HEADING
+   ========================================================= */
+
+.page-heading {
+    margin-bottom: 28px;
+}
+
+.page-heading .panel-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #7f95aa;
+    letter-spacing: 1.5px;
+}
+
+.page-heading h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.page-heading p {
+    margin: 8px 0 0;
+    color: #91a5b8;
+    font-size: 14px;
+}
+
+/* =========================================================
+   KPI CARDS
+   ========================================================= */
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.kpi-card {
+    padding: 22px;
+    min-height: 125px;
+    background: #0d1b2d;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+}
+
+.kpi-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #8297aa;
+}
+
+.kpi-value {
+    margin-top: 15px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.kpi-description {
+    margin-top: 7px;
+    font-size: 12px;
+    color: #7f94a8;
+}
+
+/* =========================================================
+   DASHBOARD GRID
+   ========================================================= */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 22px;
+}
+
+/* =========================================================
+   PANELS
+   ========================================================= */
+
+.dashboard-panel {
+    background: #0d1b2d;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 22px;
+    min-width: 0;
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.panel-label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 10px;
+    font-weight: 700;
+    color: #7e94a8;
+    letter-spacing: 1.5px;
+}
+
+.panel-header h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+/* =========================================================
+   IMPORTANT:
+   ONLY THE MIDDLE MODEL COMPARISON IS A TABLE
+   ========================================================= */
+
+.performance-comparison {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.performance-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 8px;
+}
+
+.performance-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    border-spacing: 0;
+    background: #0a1726;
+}
+
+/* Table header */
+
+.performance-table thead {
+    background: #122338;
+}
+
+.performance-table th {
+    padding: 15px 16px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    color: #9eb2c5;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Table cells */
+
+.performance-table td {
+    padding: 16px;
+    font-size: 14px;
+    color: #e4edf5;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* Last row */
+
+.performance-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Hover */
+
+.performance-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.035);
+}
+
+/* Metric column */
+
+.performance-table td:first-child {
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* Numeric columns */
+
+.performance-table td:not(:first-child) {
+    font-family: Consolas, "Courier New", monospace;
+}
+
+/* Improvement values */
+
+.performance-table .improvement {
+    font-weight: 700;
+}
+
+/* =========================================================
+   NORMAL DATA LISTS
+   These are NOT tables
+   ========================================================= */
+
+.data-list {
+    width: 100%;
+}
+
+.data-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.data-row:last-child {
+    border-bottom: none;
+}
+
+.data-row span {
+    color: #8fa4b8;
+    font-size: 13px;
+}
+
+.data-row strong {
+    color: #e8f0f8;
+    font-size: 13px;
+    text-align: right;
+}
+
+/* =========================================================
+   MODEL CONFIGURATION
+   ========================================================= */
+
+#modelConfiguration {
+    min-height: 100px;
+}
+
+/* =========================================================
+   TRAINING / TESTING DATA
+   ========================================================= */
+
+#trainingData {
+    min-height: 100px;
+}
+
+/* =========================================================
+   VALIDATION RESULTS
+   NORMAL LIST - NOT TABLE
+   ========================================================= */
+
+#validationResults {
+    width: 100%;
+}
+
+.validation-result {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.validation-result:last-child {
+    border-bottom: none;
+}
+
+.validation-result-label {
+    color: #8fa4b8;
+    font-size: 13px;
+}
+
+.validation-result-value {
+    color: #e8f0f8;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.performance-status {
+    margin-top: 14px;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.025);
+    border-radius: 6px;
+    color: #8297aa;
+    font-size: 12px;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.dashboard-footer {
+    margin-top: 30px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    color: #64798d;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .top-header {
+        padding: 0 18px;
+    }
+
+    .main-navigation {
+        padding: 0 18px;
+        gap: 14px;
+        overflow-x: auto;
+    }
+
+    .dashboard-container {
+        padding: 20px;
+    }
+
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading h1 {
+        font-size: 24px;
+    }
+
+    .data-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .data-row strong {
+        text-align: left;
+    }
+}
+/* =========================================================
+   PERFORMANCE TABLE HEADER FIX
+   ========================================================= */
+
+.performance-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+.performance-table th {
+    padding: 16px 18px !important;
+    text-align: left !important;
+    vertical-align: middle !important;
+    white-space: nowrap;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.performance-table th:last-child {
+    border-right: none;
+}
+
+.performance-table td {
+    padding: 16px 18px !important;
+    text-align: left;
+    vertical-align: middle;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.performance-table td:last-child {
+    border-right: none;
+}
+
+.performance-table thead {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.performance-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.025);
+}
+/* =====================================================
+   PERFORMANCE TABLE
+   ===================================================== */
+
+.performance-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+.performance-table th {
+    padding: 16px 20px !important;
+    text-align: left !important;
+    vertical-align: middle !important;
+    white-space: nowrap;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.performance-table th:last-child {
+    border-right: none;
+}
+
+.performance-table td {
+    padding: 16px 20px !important;
+    text-align: left !important;
+    vertical-align: middle !important;
+    white-space: nowrap;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.performance-table td:last-child {
+    border-right: none;
+}
+
+.performance-table thead {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.performance-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.025);
+}

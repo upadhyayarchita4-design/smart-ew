@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+    Smart EW Scan Strategy | Analytics
+</title>
+
+<link
+    rel="stylesheet"
+    href="css/dashboard.css"
+>
+
+
+</head>
+
+<body>
+
+<!-- =====================================================
+     HEADER
+====================================================== -->
+
+<header class="top-header">
+
+
+<!-- BRAND -->
+
+<div class="brand-section">
+
+    <div class="emblem">
+
+        <span>
+
+            <img
+                src="assets/national-emblem.jpeg"
+                alt="National Emblem of India"
+                class="national-emblem"
+            >
+
+        </span>
+
+    </div>
+
+
+    <div>
+
+        <h1>
+            Defence Research &amp; Development
+        </h1>
+
+        <p>
+            Smart Electronic Warfare System
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- SYSTEM TITLE -->
+
+<div class="system-title">
+
+    <div class="system-icon">
+        ◉
+    </div>
+
+    <div>
+
+        <h2>
+            SMART EW SCAN STRATEGY
+        </h2>
+
+        <p>
+            AI-Based Cognitive Electronic Warfare Dashboard
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- SYSTEM STATUS -->
+
+<div class="system-status-wrapper">
+
+    <span class="status-dot"></span>
+
+    <span id="system-status">
+        SYSTEM CONNECTING
+    </span>
+
+</div>
+
+
+</header>
+
+<!-- =====================================================
+     NAVIGATION
+====================================================== -->
+
+<nav class="navigation">
+
+
+<div class="nav-links">
+
+
+    <a
+        href="index.html"
+        class="nav-link"
+        data-page="home"
+    >
+        HOME
+    </a>
+
+
+    <a
+        href="analytics.html"
+        class="nav-link active"
+        data-page="analytics"
+    >
+        RF SPECTRUM
+    </a>
+
+
+    <a
+        href="emitters.html"
+        class="nav-link"
+        data-page="emitters"
+    >
+        EMITTER TRACKING
+    </a>
+
+
+    <a
+        href="analytics.html"
+        class="nav-link active"
+        data-page="analytics"
+    >
+        AI PREDICTION
+    </a>
+
+
+    <a
+        href="scan.html"
+        class="nav-link"
+        data-page="scan"
+    >
+        SMART SCAN
+    </a>
+
+
+    <a
+        href="performance.html"
+        class="nav-link"
+        data-page="performance"
+    >
+        PERFORMANCE
+    </a>
+
+</div>
+
+
+
+<!-- CONFIGURATION -->
+
+<div class="configuration">
+
+    <span>
+        CONFIGURATION
+    </span>
+
+    <select id="configuration-select">
+
+        <option value="auto">
+            AUTO
+        </option>
+
+    </select>
+
+</div>
+
+
+</nav>
+
+<!-- =====================================================
+     MAIN CONTENT
+====================================================== -->
+
+<main class="dashboard">
+
+
+<!-- =================================================
+     PAGE HEADING
+================================================== -->
+
+<section class="page-heading">
+
+    <div>
+
+        <span class="section-label">
+            AI INTELLIGENCE
+        </span>
+
+        <h2>
+            RF Spectrum &amp; AI Prediction
+        </h2>
+
+        <p>
+            Analysis of emitter prediction performance,
+            training behaviour and AI-generated intelligence.
+        </p>
+
+    </div>
+
+
+    <!-- SYSTEM CLOCK -->
+
+    <div class="system-clock">
+
+        <div id="system-time">
+            --:--:--
+        </div>
+
+        <span>
+            SYSTEM TIME
+        </span>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     SUMMARY CARDS
+================================================== -->
+
+<section class="summary-grid">
+
+
+    <!-- TRAINING SAMPLES -->
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            TRAINING SAMPLES
+        </span>
+
+        <div
+            id="training-samples"
+            class="card-value"
+        >
+            —
+        </div>
+
+        <span class="card-description">
+            Samples used for LSTM training
+        </span>
+
+    </div>
+
+
+
+    <!-- TEST SAMPLES -->
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            TEST SAMPLES
+        </span>
+
+        <div
+            id="test-samples"
+            class="card-value"
+        >
+            —
+        </div>
+
+        <span class="card-description">
+            Samples used for evaluation
+        </span>
+
+    </div>
+
+
+
+    <!-- MAE IMPROVEMENT -->
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            MAE IMPROVEMENT
+        </span>
+
+        <div
+            id="analytics-mae"
+            class="card-value"
+        >
+            —
+        </div>
+
+        <span class="card-description">
+            LSTM improvement over baseline
+        </span>
+
+    </div>
+
+
+
+    <!-- RMSE IMPROVEMENT -->
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            RMSE IMPROVEMENT
+        </span>
+
+        <div
+            id="analytics-rmse"
+            class="card-value"
+        >
+            —
+        </div>
+
+        <span class="card-description">
+            LSTM improvement over baseline
+        </span>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     TRAINING HISTORY
+================================================== -->
+
+<section class="dashboard-grid">
+
+
+    <!-- TRAINING PERFORMANCE -->
+
+    <div class="dashboard-panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="panel-label">
+                    MODEL TRAINING
+                </span>
+
+                <h3>
+                    Training History
+                </h3>
+
+            </div>
+
+            <span
+                id="training-status"
+                class="panel-label"
+            >
+                —
+            </span>
+
+        </div>
+
+
+        <div
+            id="trainingHistory"
+            class="data-list"
+        >
+
+            <div class="data-row">
+
+                <span>
+                    STATUS
+                </span>
+
+                <strong>
+                    Loading training history...
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- MODEL INFORMATION -->
+
+    <div class="dashboard-panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="panel-label">
+                    AI MODEL
+                </span>
+
+                <h3>
+                    Prediction Model
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="modelInfo"
+            class="data-list"
+        >
+
+            <div class="data-row">
+
+                <span>
+                    MODEL
+                </span>
+
+                <strong>
+                    Loading...
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =================================================
+     PREDICTION PERFORMANCE
+================================================== -->
+
+<section class="dashboard-panel">
+
+
+    <div class="panel-header">
+
+        <div>
+
+            <span class="panel-label">
+                AI PREDICTION
+            </span>
+
+            <h3>
+                Prediction Performance
+            </h3>
+
+        </div>
+
+        <span
+            id="prediction-count"
+            class="panel-label"
+        >
+            —
+        </span>
+
+    </div>
+
+
+    <div
+        class="performance-table-wrapper"
+        style="
+            width: 100%;
+            overflow-x: auto;
+            margin-top: 15px;
+        "
+    >
+
+        <table
+            class="performance-table"
+            style="
+                width: 100%;
+                border-collapse: collapse;
+                min-width: 700px;
+            "
+        >
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        EMITTER
+                    </th>
+
+                    <th>
+                        ACTUAL PRI
+                    </th>
+
+                    <th>
+                        PREDICTED PRI
+                    </th>
+
+                    <th>
+                        ABSOLUTE ERROR
+                    </th>
+
+                    <th>
+                        STATUS
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="predictionTableBody">
+
+                <tr>
+
+                    <td colspan="5">
+                        Loading prediction data...
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =================================================
+     PER-EMITTER PERFORMANCE
+================================================== -->
+
+<section class="dashboard-panel">
+
+
+    <div class="panel-header">
+
+        <div>
+
+            <span class="panel-label">
+                EMITTER ANALYTICS
+            </span>
+
+            <h3>
+                Per-Emitter Model Performance
+            </h3>
+
+        </div>
+
+        <span
+            id="emitter-metrics-count"
+            class="panel-label"
+        >
+            —
+        </span>
+
+    </div>
+
+
+    <div
+        class="performance-table-wrapper"
+        style="
+            width: 100%;
+            overflow-x: auto;
+            margin-top: 15px;
+        "
+    >
+
+        <table
+            class="performance-table"
+            style="
+                width: 100%;
+                border-collapse: collapse;
+                min-width: 650px;
+            "
+        >
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        EMITTER
+                    </th>
+
+                    <th>
+                        MAE
+                    </th>
+
+                    <th>
+                        RMSE
+                    </th>
+
+                    <th>
+                        SAMPLES
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="emitterMetricsBody">
+
+                <tr>
+
+                    <td colspan="4">
+                        Loading emitter metrics...
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =================================================
+     ANALYTICS STATUS
+================================================== -->
+
+<section class="dashboard-panel">
+
+
+    <div class="panel-header">
+
+        <div>
+
+            <span class="panel-label">
+                ANALYTICS STATUS
+            </span>
+
+            <h3>
+                AI Analytics Status
+            </h3>
+
+        </div>
+
+    </div>
+
+
+    <div
+        id="analyticsStatus"
+        class="data-list"
+    >
+
+        <div class="data-row">
+
+            <span>
+                STATUS
+            </span>
+
+            <strong>
+                Loading analytics...
+            </strong>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+</main>
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer>
+
+
+<span>
+    SMART EW SCAN STRATEGY
+</span>
+
+<span>
+    AI-ASSISTED ELECTRONIC WARFARE SYSTEM
+</span>
+
+<span>
+
+    API:
+
+    <b id="api-status">
+        CONNECTING
+    </b>
+
+</span>
+
+
+</footer>
+
+<!-- =====================================================
+     JAVASCRIPT
+====================================================== -->
+
+<script
+    src="js/api.js"
+    defer
+></script>
+
+<script
+    src="js/dashboard.js"
+    defer
+></script>
+
+<script
+    src="js/analytics.js"
+    defer
+></script>
+
+</body>
+
+</html>

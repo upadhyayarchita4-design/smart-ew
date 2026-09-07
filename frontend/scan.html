@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+ name="viewport"
+ content="width=device-width, initial-scale=1.0">
+
+<title>Smart Scan | Smart EW Scan Strategy</title>
+
+<link
+    rel="stylesheet"
+    href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<header class="top-header">
+
+
+<div class="brand-section">
+
+    <div class="emblem">
+
+        <span>
+
+            <img
+                src="assets/national-emblem.jpeg"
+                alt="National Emblem of India"
+                class="national-emblem">
+
+        </span>
+
+    </div>
+
+    <div>
+
+        <h1>
+            Defence Research &amp; Development
+        </h1>
+
+        <p>
+            Smart Electronic Warfare System
+        </p>
+
+    </div>
+
+</div>
+
+<div class="system-title">
+
+    <div class="system-icon">
+        ◉
+    </div>
+
+    <div>
+
+        <h2>
+            SMART EW SCAN STRATEGY
+        </h2>
+
+        <p>
+            AI-Based Cognitive Electronic Warfare Dashboard
+        </p>
+
+    </div>
+
+</div>
+
+<div class="system-status-wrapper">
+
+    <span class="status-dot"></span>
+
+    <span id="system-status">
+        SYSTEM CONNECTING
+    </span>
+
+</div>
+
+
+</header>
+
+<nav class="navigation">
+
+
+<div class="nav-links">
+
+    <a
+        href="index.html"
+        class="nav-link"
+        data-page="home">
+
+        HOME
+
+    </a>
+
+    <a
+        href="analytics.html"
+        class="nav-link"
+        data-page="analytics">
+
+        RF SPECTRUM
+
+    </a>
+
+    <a
+        href="emitters.html"
+        class="nav-link"
+        data-page="emitters">
+
+        EMITTER TRACKING
+
+    </a>
+
+    <a
+        href="analytics.html"
+        class="nav-link"
+        data-page="analytics">
+
+        AI PREDICTION
+
+    </a>
+
+    <a
+        href="scan.html"
+        class="nav-link active"
+        data-page="scan">
+
+        SMART SCAN
+
+    </a>
+
+    <a
+        href="performance.html"
+        class="nav-link"
+        data-page="performance">
+
+        PERFORMANCE
+
+    </a>
+
+</div>
+
+
+<div class="configuration">
+
+    <span>
+        CONFIGURATION
+    </span>
+
+    <select id="configuration-select">
+
+        <option value="auto">
+            AUTO
+        </option>
+
+    </select>
+
+</div>
+
+
+</nav>
+
+<main
+    class="dashboard"
+    id="page-content">
+
+<section class="page-heading">
+
+    <div>
+
+        <span class="section-label">
+            MISSION CONTROL
+        </span>
+
+        <h2>
+            Smart Scan Strategy
+        </h2>
+
+        <p>
+            AI-assisted scan prioritization and dynamic
+            RF surveillance strategy generated from
+            emitter intelligence.
+        </p>
+
+    </div>
+
+
+    <div class="system-clock">
+
+        <div id="system-time">
+            --:--:--
+        </div>
+
+        <span>
+            SYSTEM TIME
+        </span>
+
+    </div>
+
+</section>
+
+
+<section class="summary-grid">
+
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            NEXT EMITTER
+        </span>
+
+        <div
+            id="next-emitter"
+            class="card-value">
+
+            —
+
+        </div>
+
+        <span
+            id="next-emitter-description"
+            class="card-description">
+
+            Awaiting scan strategy
+
+        </span>
+
+    </div>
+
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            SCAN PRIORITY
+        </span>
+
+        <div
+            id="next-priority"
+            class="card-value">
+
+            —
+
+        </div>
+
+        <span
+            id="next-priority-description"
+            class="card-description">
+
+            Priority unavailable
+
+        </span>
+
+    </div>
+
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            THREAT LEVEL
+        </span>
+
+        <div
+            id="next-threat"
+            class="card-value">
+
+            —
+
+        </div>
+
+        <span
+            id="next-threat-description"
+            class="card-description">
+
+            Threat assessment unavailable
+
+        </span>
+
+    </div>
+
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            SCAN ORDER
+        </span>
+
+        <div
+            id="next-scan-order"
+            class="card-value">
+
+            —
+
+        </div>
+
+        <span
+            id="next-scan-order-description"
+            class="card-description">
+
+            Scan order unavailable
+
+        </span>
+
+    </div>
+
+
+</section>
+
+
+<section class="main-grid">
+
+
+    <div class="panel decision-panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="section-label">
+                    AI DECISION
+                </span>
+
+                <h3>
+                    Recommended Scan
+                </h3>
+
+            </div>
+
+            <div class="ai-badge">
+                AI
+            </div>
+
+        </div>
+
+
+        <div class="decision-content">
+
+
+            <div class="recommended-emitter">
+
+                <span class="small-label">
+                    RECOMMENDED EMITTER
+                </span>
+
+                <div
+                    id="recommended-emitter"
+                    class="emitter-number">
+
+                    —
+
+                </div>
+
+            </div>
+
+
+            <div class="scan-status">
+
+                <span
+                    id="scan-threat-badge"
+                    class="threat-badge">
+
+                    WAITING
+
+                </span>
+
+                <span
+                    id="scan-action"
+                    class="scan-action">
+
+                    Awaiting strategy
+
+                </span>
+
+            </div>
+
+
+            <div class="pri-display">
+
+
+                <div class="pri-column">
+
+                    <span>
+                        CURRENT PRI
+                    </span>
+
+                    <strong id="current-pri">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="pri-arrow">
+                    →
+                </div>
+
+
+                <div class="pri-column">
+
+                    <span>
+                        PREDICTED PRI
+                    </span>
+
+                    <strong id="predicted-pri">
+                        —
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="scan-metrics">
+
+
+                <div class="metric">
+
+                    <span>
+                        PRIORITY SCORE
+                    </span>
+
+                    <strong id="priority-score">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="metric">
+
+                    <span>
+                        SCAN URGENCY
+                    </span>
+
+                    <strong id="scan-urgency">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="metric">
+
+                    <span>
+                        DWELL WEIGHT
+                    </span>
+
+                    <strong id="dwell-weight">
+                        —
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="scan-metrics">
+
+
+                <div class="metric">
+
+                    <span>
+                        SCAN ALLOCATION
+                    </span>
+
+                    <strong id="scan-allocation">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="metric">
+
+                    <span>
+                        SCAN INTERVAL
+                    </span>
+
+                    <strong id="scan-interval">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="metric">
+
+                    <span>
+                        AI STATUS
+                    </span>
+
+                    <strong id="scan-ai-status">
+                        —
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="strategy-message">
+
+                <span class="small-label">
+                    STRATEGY
+                </span>
+
+                <p id="strategy-message">
+                    Waiting for scan strategy...
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <div class="panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="section-label">
+                    SCAN CONTROL
+                </span>
+
+                <h3>
+                    Next Scan Parameters
+                </h3>
+
+            </div>
+
+            <div id="scan-status-label">
+                WAITING
+            </div>
+
+        </div>
+
+
+        <div class="decision-content">
+
+
+            <div class="scan-metrics">
+
+
+                <div class="metric">
+
+                    <span>
+                        EMITTER
+                    </span>
+
+                    <strong id="control-emitter">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="metric">
+
+                    <span>
+                        SCAN ORDER
+                    </span>
+
+                    <strong id="control-order">
+                        —
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="scan-metrics">
+
+
+                <div class="metric">
+
+                    <span>
+                        THREAT SCORE
+                    </span>
+
+                    <strong id="control-threat-score">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="metric">
+
+                    <span>
+                        PRIORITY
+                    </span>
+
+                    <strong id="control-priority">
+                        —
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="scan-metrics">
+
+
+                <div class="metric">
+
+                    <span>
+                        ACTIVITY
+                    </span>
+
+                    <strong id="control-activity">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="metric">
+
+                    <span>
+                        AI PREDICTION
+                    </span>
+
+                    <strong id="control-ai">
+                        —
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="strategy-message">
+
+                <span class="small-label">
+                    SCAN ACTION
+                </span>
+
+                <p id="control-action">
+                    Waiting for scan action...
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+<section class="panel">
+
+
+    <div class="panel-header">
+
+        <div>
+
+            <span class="section-label">
+                SCAN STRATEGY
+            </span>
+
+            <h3>
+                Emitter Scan Prioritization
+            </h3>
+
+        </div>
+
+
+        <div id="strategy-count">
+            — emitters
+        </div>
+
+    </div>
+
+
+    <div class="table-container">
+
+
+        <table class="data-table">
+
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        EMITTER
+                    </th>
+
+                    <th>
+                        THREAT
+                    </th>
+
+                    <th>
+                        PRIORITY
+                    </th>
+
+                    <th>
+                        URGENCY
+                    </th>
+
+                    <th>
+                        DWELL WEIGHT
+                    </th>
+
+                    <th>
+                        AI STATUS
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="scan-strategy-body">
+
+                <tr>
+
+                    <td colspan="6">
+                        Loading scan strategy...
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+
+        </table>
+
+
+    </div>
+
+
+</section>
+
+
+<section class="panel">
+
+
+    <div class="panel-header">
+
+        <div>
+
+            <span class="section-label">
+                STRATEGY STATUS
+            </span>
+
+            <h3>
+                Scan System Information
+            </h3>
+
+        </div>
+
+    </div>
+
+
+    <div class="decision-content">
+
+
+        <div class="strategy-message">
+
+            <span class="small-label">
+                DATA SOURCE
+            </span>
+
+            <p id="scan-source">
+                Waiting for backend scan strategy...
+            </p>
+
+        </div>
+
+
+        <div class="strategy-message">
+
+            <span class="small-label">
+                LAST UPDATE
+            </span>
+
+            <p id="scan-last-update">
+                —
+            </p>
+
+        </div>
+
+
+        <div class="strategy-message">
+
+            <span class="small-label">
+                SYSTEM MESSAGE
+            </span>
+
+            <p id="scan-system-message">
+                Scan strategy is waiting for data.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+</main>
+
+<footer>
+
+
+<span>
+    SMART EW SCAN STRATEGY
+</span>
+
+<span>
+    AI-ASSISTED ELECTRONIC WARFARE SYSTEM
+</span>
+
+<span>
+    API:
+    <b id="api-status">
+        CONNECTING
+    </b>
+</span>
+
+</footer>
+
+<script
+    src="js/api.js"
+    defer>
+</script>
+
+<script
+    src="js/scan.js"
+    defer>
+</script>
+
+</body>
+
+</html>

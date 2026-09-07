@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+    Smart EW Scan Strategy | Performance
+</title>
+
+<link
+    rel="stylesheet"
+    href="css/dashboard.css"
+>
+
+</head>
+
+<body>
+
+<!-- =====================================================
+     HEADER
+====================================================== -->
+
+<header class="top-header">
+
+
+<!-- BRAND -->
+
+<div class="brand-section">
+
+    <div class="emblem">
+
+        <span>
+
+            <img
+                src="assets/national-emblem.jpeg"
+                alt="National Emblem of India"
+                class="national-emblem"
+            >
+
+        </span>
+
+    </div>
+
+
+    <div>
+
+        <h1>
+            Defence Research &amp; Development
+        </h1>
+
+        <p>
+            Smart Electronic Warfare System
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- SYSTEM TITLE -->
+
+<div class="system-title">
+
+    <div class="system-icon">
+        ◉
+    </div>
+
+    <div>
+
+        <h2>
+            SMART EW SCAN STRATEGY
+        </h2>
+
+        <p>
+            AI-Based Cognitive Electronic Warfare Dashboard
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- SYSTEM STATUS -->
+
+<div class="system-status-wrapper">
+
+    <span class="status-dot"></span>
+
+    <span id="system-status">
+        SYSTEM CONNECTING
+    </span>
+
+</div>
+
+
+</header>
+
+<!-- =====================================================
+     NAVIGATION
+====================================================== -->
+
+<nav class="navigation">
+
+
+<div class="nav-links">
+
+
+    <!-- HOME -->
+
+    <a
+        href="index.html"
+        class="nav-link"
+        data-page="home"
+    >
+        HOME
+    </a>
+
+
+
+    <!-- RF SPECTRUM -->
+
+    <a
+        href="analytics.html"
+        class="nav-link"
+        data-page="analytics"
+    >
+        RF SPECTRUM
+    </a>
+
+
+
+    <!-- EMITTER TRACKING -->
+
+    <a
+        href="emitters.html"
+        class="nav-link"
+        data-page="emitters"
+    >
+        EMITTER TRACKING
+    </a>
+
+
+
+    <!-- AI PREDICTION -->
+
+    <a
+        href="analytics.html"
+        class="nav-link"
+        data-page="analytics"
+    >
+        AI PREDICTION
+    </a>
+
+
+
+    <!-- SMART SCAN -->
+
+    <a
+        href="scan.html"
+        class="nav-link"
+        data-page="scan"
+    >
+        SMART SCAN
+    </a>
+
+
+
+    <!-- PERFORMANCE -->
+
+    <a
+        href="performance.html"
+        class="nav-link active"
+        data-page="performance"
+    >
+        PERFORMANCE
+    </a>
+
+</div>
+
+
+
+<!-- CONFIGURATION -->
+
+<div class="configuration">
+
+    <span>
+        CONFIGURATION
+    </span>
+
+    <select id="configuration-select">
+
+        <option value="auto">
+            AUTO
+        </option>
+
+    </select>
+
+</div>
+
+</nav>
+
+<!-- =====================================================
+     MAIN CONTENT
+====================================================== -->
+
+<main class="dashboard">
+
+<!-- =================================================
+     PAGE HEADING
+================================================== -->
+
+<section class="page-heading">
+
+    <div>
+
+        <span class="section-label">
+            SYSTEM EVALUATION
+        </span>
+
+        <h2>
+            Performance Analysis
+        </h2>
+
+        <p>
+            Evaluation of AI prediction performance against
+            the baseline model.
+        </p>
+
+    </div>
+
+
+    <!-- SYSTEM CLOCK -->
+
+    <div class="system-clock">
+
+        <div id="system-time">
+            --:--:--
+        </div>
+
+        <span>
+            SYSTEM TIME
+        </span>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     KPI CARDS
+================================================== -->
+
+<section class="kpi-grid">
+
+
+    <!-- LSTM MAE -->
+
+    <div class="kpi-card">
+
+        <div class="kpi-label">
+            LSTM MAE
+        </div>
+
+        <div
+            class="kpi-value"
+            id="maeValue"
+        >
+            —
+        </div>
+
+        <div class="kpi-description">
+            Mean Absolute Error
+        </div>
+
+    </div>
+
+
+
+    <!-- LSTM RMSE -->
+
+    <div class="kpi-card">
+
+        <div class="kpi-label">
+            LSTM RMSE
+        </div>
+
+        <div
+            class="kpi-value"
+            id="rmseValue"
+        >
+            —
+        </div>
+
+        <div class="kpi-description">
+            Root Mean Squared Error
+        </div>
+
+    </div>
+
+
+
+    <!-- MAE IMPROVEMENT -->
+
+    <div class="kpi-card">
+
+        <div class="kpi-label">
+            MAE IMPROVEMENT
+        </div>
+
+        <div
+            class="kpi-value"
+            id="maeImprovement"
+        >
+            —
+        </div>
+
+        <div class="kpi-description">
+            Improvement over baseline
+        </div>
+
+    </div>
+
+
+
+    <!-- RMSE IMPROVEMENT -->
+
+    <div class="kpi-card">
+
+        <div class="kpi-label">
+            RMSE IMPROVEMENT
+        </div>
+
+        <div
+            class="kpi-value"
+            id="rmseImprovement"
+        >
+            —
+        </div>
+
+        <div class="kpi-description">
+            Improvement over baseline
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =================================================
+     MODEL COMPARISON
+================================================== -->
+
+<section class="dashboard-grid">
+
+
+    <div class="dashboard-panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="panel-label">
+                    MODEL COMPARISON
+                </span>
+
+                <h3>
+                    AI Performance
+                </h3>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="performance-table-wrapper"
+            style="
+                width: 100%;
+                overflow-x: auto;
+                margin-top: 15px;
+            "
+        >
+
+            <table
+                class="performance-table"
+                style="
+                    width: 100%;
+                    border-collapse: collapse;
+                    min-width: 650px;
+                "
+            >
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            METRIC
+                        </th>
+
+                        <th>
+                            LSTM v2
+                        </th>
+
+                        <th>
+                            NAIVE BASELINE
+                        </th>
+
+                        <th>
+                            IMPROVEMENT
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <!-- MAE -->
+
+                    <tr>
+
+                        <td>
+                            MAE
+                        </td>
+
+                        <td id="tableLstmMae">
+                            —
+                        </td>
+
+                        <td id="tableNaiveMae">
+                            —
+                        </td>
+
+                        <td id="tableMaeImprovement">
+                            —
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- MSE -->
+
+                    <tr>
+
+                        <td>
+                            MSE
+                        </td>
+
+                        <td id="tableLstmMse">
+                            —
+                        </td>
+
+                        <td id="tableNaiveMse">
+                            —
+                        </td>
+
+                        <td>
+                            —
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- RMSE -->
+
+                    <tr>
+
+                        <td>
+                            RMSE
+                        </td>
+
+                        <td id="tableLstmRmse">
+                            —
+                        </td>
+
+                        <td id="tableNaiveRmse">
+                            —
+                        </td>
+
+                        <td id="tableRmseImprovement">
+                            —
+                        </td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =================================================
+         VALIDATION RESULTS
+    ================================================== -->
+
+    <div class="dashboard-panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="panel-label">
+                    MEMBER 5
+                </span>
+
+                <h3>
+                    Validation Results
+                </h3>
+
+            </div>
+
+            <span
+                id="validationCount"
+                class="panel-label"
+            >
+                —
+            </span>
+
+        </div>
+
+
+        <div
+            id="validationResults"
+            class="data-list"
+        >
+
+            <div class="data-row">
+
+                <span>
+                    STATUS
+                </span>
+
+                <strong>
+                    Loading validation results...
+                </strong>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     MODEL CONFIGURATION + TRAINING DATA
+================================================== -->
+
+<section class="dashboard-grid">
+
+
+    <!-- MODEL CONFIGURATION -->
+
+    <div class="dashboard-panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="panel-label">
+                    MODEL CONFIGURATION
+                </span>
+
+                <h3>
+                    LSTM v2 Configuration
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="modelConfiguration"
+            class="data-list"
+        >
+
+            <div class="data-row">
+
+                <span>
+                    MODEL
+                </span>
+
+                <strong>
+                    Loading...
+                </strong>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- TRAINING / TESTING DATA -->
+
+    <div class="dashboard-panel">
+
+
+        <div class="panel-header">
+
+            <div>
+
+                <span class="panel-label">
+                    DATASET
+                </span>
+
+                <h3>
+                    Training &amp; Testing Data
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="trainingData"
+            class="data-list"
+        >
+
+            <div class="data-row">
+
+                <span>
+                    STATUS
+                </span>
+
+                <strong>
+                    Loading...
+                </strong>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer>
+
+
+<span>
+    SMART EW SCAN STRATEGY
+</span>
+
+<span>
+    AI-ASSISTED ELECTRONIC WARFARE SYSTEM
+</span>
+
+<span>
+
+    API:
+
+    <b id="api-status">
+        CONNECTING
+    </b>
+
+</span>
+
+
+</footer>
+
+<!-- =====================================================
+     JAVASCRIPT
+====================================================== -->
+
+<script
+    src="js/api.js"
+    defer
+></script>
+
+<script
+    src="js/dashboard.js"
+    defer
+></script>
+
+<script
+    src="js/performance.js"
+    defer
+></script>

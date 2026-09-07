@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Emitter Tracking | Smart EW Scan Strategy</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+
+</head>
+
+<body>
+
+<header class="top-header">
+
+
+<div class="brand-section">
+
+    <div class="emblem">
+        <span>
+            <img
+                src="assets/national-emblem.jpeg"
+                alt="National Emblem of India"
+                class="national-emblem">
+        </span>
+    </div>
+
+    <div>
+        <h1>Defence Research &amp; Development</h1>
+        <p>Smart Electronic Warfare System</p>
+    </div>
+
+</div>
+
+<div class="system-title">
+
+    <div class="system-icon">◉</div>
+
+    <div>
+        <h2>SMART EW SCAN STRATEGY</h2>
+        <p>AI-Based Cognitive Electronic Warfare Dashboard</p>
+    </div>
+
+</div>
+
+<div class="system-status-wrapper">
+
+    <span class="status-dot"></span>
+
+    <span id="system-status">
+        SYSTEM CONNECTING
+    </span>
+
+</div>
+
+
+</header>
+
+<nav class="navigation">
+
+
+<div class="nav-links">
+
+    <a href="index.html"
+       class="nav-link"
+       data-page="home">
+        HOME
+    </a>
+
+    <a href="analytics.html"
+       class="nav-link"
+       data-page="analytics">
+        RF SPECTRUM
+    </a>
+
+    <a href="emitters.html"
+       class="nav-link active"
+       data-page="emitters">
+        EMITTER TRACKING
+    </a>
+
+    <a href="analytics.html"
+       class="nav-link"
+       data-page="analytics">
+        AI PREDICTION
+    </a>
+
+    <a href="scan.html"
+       class="nav-link"
+       data-page="scan">
+        SMART SCAN
+    </a>
+
+    <a href="performance.html"
+       class="nav-link"
+       data-page="performance">
+        PERFORMANCE
+    </a>
+
+</div>
+
+<div class="configuration">
+
+    <span>CONFIGURATION</span>
+
+    <select id="configuration-select">
+
+        <option value="auto">
+            AUTO
+        </option>
+
+    </select>
+
+</div>
+
+
+</nav>
+
+<main class="dashboard" id="page-content">
+
+
+<section class="page-heading">
+
+    <div>
+
+        <span class="section-label">
+            EMITTER TRACKING
+        </span>
+
+        <h2>
+            Detected Emitter Overview
+        </h2>
+
+        <p>
+            Dynamic tracking of detected emitters,
+            temporal behaviour, threat assessment and
+            AI prediction status.
+        </p>
+
+    </div>
+
+    <div class="system-clock">
+
+        <div id="system-time">
+            --:--:--
+        </div>
+
+        <span>
+            SYSTEM TIME
+        </span>
+
+    </div>
+
+</section>
+
+
+<section class="summary-grid">
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            DISCOVERED EMITTERS
+        </span>
+
+        <div
+            id="emitter-total"
+            class="card-value">
+            —
+        </div>
+
+        <span
+            id="emitter-total-description"
+            class="card-description">
+            Awaiting emitter data
+        </span>
+
+    </div>
+
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            HIGH THREAT
+        </span>
+
+        <div
+            id="high-threat-count"
+            class="card-value">
+            —
+        </div>
+
+        <span class="card-description">
+            High threat emitters
+        </span>
+
+    </div>
+
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            ACTIVE EMITTERS
+        </span>
+
+        <div
+            id="active-emitter-count"
+            class="card-value">
+            —
+        </div>
+
+        <span class="card-description">
+            High activity state
+        </span>
+
+    </div>
+
+
+    <div class="summary-card">
+
+        <span class="card-label">
+            TOP PRIORITY
+        </span>
+
+        <div
+            id="top-priority-emitter"
+            class="card-value">
+            —
+        </div>
+
+        <span
+            id="top-priority-description"
+            class="card-description">
+            Awaiting scan strategy
+        </span>
+
+    </div>
+
+</section>
+
+
+<section class="panel">
+
+    <div class="panel-header">
+
+        <div>
+
+            <span class="section-label">
+                EMITTER DATABASE
+            </span>
+
+            <h3>
+                Detected Emitters
+            </h3>
+
+        </div>
+
+        <div class="live-indicator">
+
+            <span class="live-dot"></span>
+
+            LIVE
+
+        </div>
+
+    </div>
+
+
+    <div class="table-container">
+
+        <table class="data-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>EMITTER</th>
+                    <th>THREAT</th>
+                    <th>ACTIVITY</th>
+                    <th>CURRENT PRI</th>
+                    <th>PREDICTED PRI</th>
+                    <th>CONFIDENCE</th>
+                    <th>THREAT SCORE</th>
+                    <th>PRIORITY</th>
+                    <th>SCAN ORDER</th>
+                    <th>AI STATUS</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="emitters-table-body">
+
+                <tr>
+
+                    <td
+                        colspan="10"
+                        class="table-empty">
+
+                        Loading emitter data...
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<section
+    id="emitter-status-message"
+    class="panel">
+
+    <div class="panel-header">
+
+        <div>
+
+            <span class="section-label">
+                SYSTEM STATUS
+            </span>
+
+            <h3>
+                Emitter Tracking Status
+            </h3>
+
+        </div>
+
+    </div>
+
+
+    <div class="decision-content">
+
+        <p id="tracking-message">
+            Connecting to emitter tracking service...
+        </p>
+
+    </div>
+
+</section>
+
+
+</main>
+
+<footer>
+
+
+<span>
+    SMART EW SCAN STRATEGY
+</span>
+
+<span>
+    AI-ASSISTED ELECTRONIC WARFARE SYSTEM
+</span>
+
+<span>
+    API:
+    <b id="api-status">
+        CONNECTING
+    </b>
+</span>
+
+
+</footer>
+
+<script src="js/api.js" defer></script>
+
+<script src="js/emitters.js" defer></script>
+
+</body>
+
+</html>
