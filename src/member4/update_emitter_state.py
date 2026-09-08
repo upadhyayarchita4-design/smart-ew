@@ -30,6 +30,7 @@ LSTM_DIR = (
     PROJECT_ROOT
     / "outputs"
     / "member4"
+    / "processed"
     / "lstm"
 )
 
